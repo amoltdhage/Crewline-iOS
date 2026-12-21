@@ -29,3 +29,10 @@ Built with **Swift 6 strict concurrency**, **SwiftUI** (Universal iPhone + iPad)
 ```bash
 swift test --disable-sandbox
 ```
+
+---
+
+## License
+
+MIT License — see [LICENSE](LICENSE) for details.
+
