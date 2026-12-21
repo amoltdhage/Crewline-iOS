@@ -1,0 +1,604 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* AppEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* AppEntry.swift */; };
+		A10000000000000000000002 /* CrewlineApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* CrewlineApp.swift */; };
+		A10000000000000000000003 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* DIContainer.swift */; };
+		A10000000000000000000004 /* RootNavigationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* RootNavigationView.swift */; };
+		A10000000000000000000005 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* KeychainService.swift */; };
+		A10000000000000000000006 /* AttachmentStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* AttachmentStorage.swift */; };
+		A10000000000000000000007 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* APIService.swift */; };
+		A10000000000000000000008 /* DemoDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* DemoDataSeeder.swift */; };
+		A10000000000000000000009 /* ManagedObjects.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* ManagedObjects.swift */; };
+		A1000000000000000000000A /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000A /* PersistenceController.swift */; };
+		A1000000000000000000000B /* CoreDataCatalogRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000B /* CoreDataCatalogRepository.swift */; };
+		A1000000000000000000000C /* CoreDataTemplateRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000C /* CoreDataTemplateRepository.swift */; };
+		A1000000000000000000000D /* CoreDataWorkOrderRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000D /* CoreDataWorkOrderRepository.swift */; };
+		A1000000000000000000000E /* SyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000E /* SyncEngine.swift */; };
+		A1000000000000000000000F /* ConflictResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000F /* ConflictResolver.swift */; };
+		A10000000000000000000010 /* DomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000010 /* DomainModels.swift */; };
+		A10000000000000000000011 /* SmartLogicEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000011 /* SmartLogicEngine.swift */; };
+		A10000000000000000000012 /* RepositoryProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000012 /* RepositoryProtocols.swift */; };
+		A10000000000000000000013 /* DomainServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000013 /* DomainServices.swift */; };
+		A10000000000000000000014 /* WorkOrderUseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000014 /* WorkOrderUseCases.swift */; };
+		A10000000000000000000015 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000015 /* Color+Hex.swift */; };
+		A10000000000000000000016 /* CrewComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000016 /* CrewComponents.swift */; };
+		A10000000000000000000017 /* Layout+Crewline.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000017 /* Layout+Crewline.swift */; };
+		A10000000000000000000018 /* Typography+Crewline.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000018 /* Typography+Crewline.swift */; };
+		A10000000000000000000019 /* ViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000019 /* ViewModels.swift */; };
+		A1000000000000000000001A /* AdminView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001A /* AdminView.swift */; };
+		A1000000000000000000001B /* ApprovalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001B /* ApprovalsView.swift */; };
+		A1000000000000000000001C /* AuthViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001C /* AuthViews.swift */; };
+		A1000000000000000000001D /* DispatchBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001D /* DispatchBoardView.swift */; };
+		A1000000000000000000001E /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001E /* ChecklistView.swift */; };
+		A1000000000000000000001F /* EvidenceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001F /* EvidenceViews.swift */; };
+		A10000000000000000000020 /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000020 /* InsightsView.swift */; };
+		A10000000000000000000021 /* JobDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000021 /* JobDetailView.swift */; };
+		A10000000000000000000022 /* ReportPreviewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000022 /* ReportPreviewSheet.swift */; };
+		A10000000000000000000023 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000023 /* TodayView.swift */; };
+		A10000000000000000000024 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000024 /* Assets.xcassets */; };
+		A10000000000000000000025 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000025 /* PrivacyInfo.xcprivacy */; };
+		A10000000000000000000026 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000026 /* Localizable.xcstrings */; };
+		A20000000000000000000001 /* CrewlineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* CrewlineTests.swift */; };
+		A30000000000000000000001 /* CrewlineUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000000000000000000001 /* CrewlineUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C10000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D10000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T10000000000000000000001;
+			remoteInfo = Crewline;
+		};
+		C10000000000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D10000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T10000000000000000000001;
+			remoteInfo = Crewline;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* AppEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/App/AppEntry.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000002 /* CrewlineApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/App/CrewlineApp.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000003 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/App/DIContainer.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000004 /* RootNavigationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/App/RootNavigationView.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000005 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Data/Keychain/KeychainService.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000006 /* AttachmentStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Data/Media/AttachmentStorage.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000007 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Data/Network/APIService.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000008 /* DemoDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Data/Persistence/DemoDataSeeder.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000009 /* ManagedObjects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Data/Persistence/ManagedObjects.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000000A /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Data/Persistence/PersistenceController.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000000B /* CoreDataCatalogRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Data/Repositories/CoreDataCatalogRepository.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000000C /* CoreDataTemplateRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Data/Repositories/CoreDataTemplateRepository.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000000D /* CoreDataWorkOrderRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Data/Repositories/CoreDataWorkOrderRepository.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000000E /* SyncEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Data/SyncEngine/SyncEngine.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000000F /* ConflictResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Domain/Models/ConflictResolver.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000010 /* DomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Domain/Models/DomainModels.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000011 /* SmartLogicEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Domain/Models/SmartLogicEngine.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000012 /* RepositoryProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Domain/Repositories/RepositoryProtocols.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000013 /* DomainServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Domain/Services/DomainServices.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000014 /* WorkOrderUseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Domain/UseCases/WorkOrderUseCases.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000015 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/DesignSystem/Color+Hex.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000016 /* CrewComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/DesignSystem/CrewComponents.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000017 /* Layout+Crewline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/DesignSystem/Layout+Crewline.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000018 /* Typography+Crewline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/DesignSystem/Typography+Crewline.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000019 /* ViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/ViewModels/ViewModels.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000001A /* AdminView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/Views/Admin/AdminView.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000001B /* ApprovalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/Views/Approvals/ApprovalsView.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000001C /* AuthViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/Views/Auth/AuthViews.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000001D /* DispatchBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/Views/Board/DispatchBoardView.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000001E /* ChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/Views/Checklist/ChecklistView.swift"; sourceTree = SOURCE_ROOT; };
+		B1000000000000000000001F /* EvidenceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/Views/Evidence/EvidenceViews.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000020 /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/Views/Insights/InsightsView.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000021 /* JobDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/Views/JobDetail/JobDetailView.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000022 /* ReportPreviewSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/Views/Reports/ReportPreviewSheet.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000023 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Crewline/Presentation/Views/Today/TodayView.swift"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000024 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Crewline/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000025 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Crewline/Resources/PrivacyInfo.xcprivacy"; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000026 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = "Crewline/Resources/Localizable.xcstrings"; sourceTree = SOURCE_ROOT; };
+		B100000000000000000003E7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Crewline/Resources/Info.plist"; sourceTree = SOURCE_ROOT; };
+		B20000000000000000000001 /* CrewlineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CrewlineTests/CrewlineTests.swift"; sourceTree = SOURCE_ROOT; };
+		B30000000000000000000001 /* CrewlineUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CrewlineUITests/CrewlineUITests.swift"; sourceTree = SOURCE_ROOT; };
+		P10000000000000000000001 /* Crewline.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Crewline.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		P10000000000000000000002 /* CrewlineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CrewlineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		P10000000000000000000003 /* CrewlineUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CrewlineUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G10000000000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				G10000000000000000000001 /* Crewline */,
+				G10000000000000000000002 /* CrewlineTests */,
+				G10000000000000000000003 /* CrewlineUITests */,
+				G10000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000000000000000000001 /* Crewline */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* AppEntry.swift */,
+				B10000000000000000000002 /* CrewlineApp.swift */,
+				B10000000000000000000003 /* DIContainer.swift */,
+				B10000000000000000000004 /* RootNavigationView.swift */,
+				B10000000000000000000005 /* KeychainService.swift */,
+				B10000000000000000000006 /* AttachmentStorage.swift */,
+				B10000000000000000000007 /* APIService.swift */,
+				B10000000000000000000008 /* DemoDataSeeder.swift */,
+				B10000000000000000000009 /* ManagedObjects.swift */,
+				B1000000000000000000000A /* PersistenceController.swift */,
+				B1000000000000000000000B /* CoreDataCatalogRepository.swift */,
+				B1000000000000000000000C /* CoreDataTemplateRepository.swift */,
+				B1000000000000000000000D /* CoreDataWorkOrderRepository.swift */,
+				B1000000000000000000000E /* SyncEngine.swift */,
+				B1000000000000000000000F /* ConflictResolver.swift */,
+				B10000000000000000000010 /* DomainModels.swift */,
+				B10000000000000000000011 /* SmartLogicEngine.swift */,
+				B10000000000000000000012 /* RepositoryProtocols.swift */,
+				B10000000000000000000013 /* DomainServices.swift */,
+				B10000000000000000000014 /* WorkOrderUseCases.swift */,
+				B10000000000000000000015 /* Color+Hex.swift */,
+				B10000000000000000000016 /* CrewComponents.swift */,
+				B10000000000000000000017 /* Layout+Crewline.swift */,
+				B10000000000000000000018 /* Typography+Crewline.swift */,
+				B10000000000000000000019 /* ViewModels.swift */,
+				B1000000000000000000001A /* AdminView.swift */,
+				B1000000000000000000001B /* ApprovalsView.swift */,
+				B1000000000000000000001C /* AuthViews.swift */,
+				B1000000000000000000001D /* DispatchBoardView.swift */,
+				B1000000000000000000001E /* ChecklistView.swift */,
+				B1000000000000000000001F /* EvidenceViews.swift */,
+				B10000000000000000000020 /* InsightsView.swift */,
+				B10000000000000000000021 /* JobDetailView.swift */,
+				B10000000000000000000022 /* ReportPreviewSheet.swift */,
+				B10000000000000000000023 /* TodayView.swift */,
+				B10000000000000000000024 /* Assets.xcassets */,
+				B10000000000000000000025 /* PrivacyInfo.xcprivacy */,
+				B10000000000000000000026 /* Localizable.xcstrings */,
+				B100000000000000000003E7 /* Info.plist */,
+			);
+			name = Crewline;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000002 /* CrewlineTests */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000001 /* CrewlineTests.swift */,
+			);
+			name = CrewlineTests;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000003 /* CrewlineUITests */ = {
+			isa = PBXGroup;
+			children = (
+				B30000000000000000000001 /* CrewlineUITests.swift */,
+			);
+			name = CrewlineUITests;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				P10000000000000000000001 /* Crewline.app */,
+				P10000000000000000000002 /* CrewlineTests.xctest */,
+				P10000000000000000000003 /* CrewlineUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10000000000000000000001 /* Crewline */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L10000000000000000000002 /* Build configuration list for PBXNativeTarget "Crewline" */;
+			buildPhases = (
+				S10000000000000000000001 /* Sources */,
+				F10000000000000000000001 /* Frameworks */,
+				R10000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Crewline;
+			productName = Crewline;
+			productReference = P10000000000000000000001 /* Crewline.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T10000000000000000000002 /* CrewlineTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L10000000000000000000003 /* Build configuration list for PBXNativeTarget "CrewlineTests" */;
+			buildPhases = (
+				S10000000000000000000002 /* Sources */,
+				F10000000000000000000002 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D20000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = CrewlineTests;
+			productName = CrewlineTests;
+			productReference = P10000000000000000000002 /* CrewlineTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		T10000000000000000000003 /* CrewlineUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L10000000000000000000004 /* Build configuration list for PBXNativeTarget "CrewlineUITests" */;
+			buildPhases = (
+				S10000000000000000000003 /* Sources */,
+				F10000000000000000000003 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D20000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = CrewlineUITests;
+			productName = CrewlineUITests;
+			productReference = P10000000000000000000003 /* CrewlineUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					T10000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					T10000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = T10000000000000000000001;
+					};
+					T10000000000000000000003 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = T10000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = L10000000000000000000001 /* Build configuration list for PBXProject "Crewline" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G10000000000000000000000;
+			productRefGroup = G10000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10000000000000000000001 /* Crewline */,
+				T10000000000000000000002 /* CrewlineTests */,
+				T10000000000000000000003 /* CrewlineUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000024 /* Assets.xcassets in Resources */,
+				A10000000000000000000025 /* PrivacyInfo.xcprivacy in Resources */,
+				A10000000000000000000026 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* AppEntry.swift in Sources */,
+				A10000000000000000000002 /* CrewlineApp.swift in Sources */,
+				A10000000000000000000003 /* DIContainer.swift in Sources */,
+				A10000000000000000000004 /* RootNavigationView.swift in Sources */,
+				A10000000000000000000005 /* KeychainService.swift in Sources */,
+				A10000000000000000000006 /* AttachmentStorage.swift in Sources */,
+				A10000000000000000000007 /* APIService.swift in Sources */,
+				A10000000000000000000008 /* DemoDataSeeder.swift in Sources */,
+				A10000000000000000000009 /* ManagedObjects.swift in Sources */,
+				A1000000000000000000000A /* PersistenceController.swift in Sources */,
+				A1000000000000000000000B /* CoreDataCatalogRepository.swift in Sources */,
+				A1000000000000000000000C /* CoreDataTemplateRepository.swift in Sources */,
+				A1000000000000000000000D /* CoreDataWorkOrderRepository.swift in Sources */,
+				A1000000000000000000000E /* SyncEngine.swift in Sources */,
+				A1000000000000000000000F /* ConflictResolver.swift in Sources */,
+				A10000000000000000000010 /* DomainModels.swift in Sources */,
+				A10000000000000000000011 /* SmartLogicEngine.swift in Sources */,
+				A10000000000000000000012 /* RepositoryProtocols.swift in Sources */,
+				A10000000000000000000013 /* DomainServices.swift in Sources */,
+				A10000000000000000000014 /* WorkOrderUseCases.swift in Sources */,
+				A10000000000000000000015 /* Color+Hex.swift in Sources */,
+				A10000000000000000000016 /* CrewComponents.swift in Sources */,
+				A10000000000000000000017 /* Layout+Crewline.swift in Sources */,
+				A10000000000000000000018 /* Typography+Crewline.swift in Sources */,
+				A10000000000000000000019 /* ViewModels.swift in Sources */,
+				A1000000000000000000001A /* AdminView.swift in Sources */,
+				A1000000000000000000001B /* ApprovalsView.swift in Sources */,
+				A1000000000000000000001C /* AuthViews.swift in Sources */,
+				A1000000000000000000001D /* DispatchBoardView.swift in Sources */,
+				A1000000000000000000001E /* ChecklistView.swift in Sources */,
+				A1000000000000000000001F /* EvidenceViews.swift in Sources */,
+				A10000000000000000000020 /* InsightsView.swift in Sources */,
+				A10000000000000000000021 /* JobDetailView.swift in Sources */,
+				A10000000000000000000022 /* ReportPreviewSheet.swift in Sources */,
+				A10000000000000000000023 /* TodayView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S10000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000000000000000000001 /* CrewlineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S10000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A30000000000000000000001 /* CrewlineUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D20000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T10000000000000000000001 /* Crewline */;
+			targetProxy = C10000000000000000000001 /* PBXContainerItemProxy */;
+		};
+		D20000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T10000000000000000000001 /* Crewline */;
+			targetProxy = C10000000000000000000002 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BC1000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		BC1000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		BC2000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Crewline/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.crewline.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC2000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Crewline/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.crewline.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BC3000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.crewline.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Crewline.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Crewline";
+			};
+			name = Debug;
+		};
+		BC3000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.crewline.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Crewline.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Crewline";
+			};
+			name = Release;
+		};
+		BC4000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.crewline.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Crewline;
+			};
+			name = Debug;
+		};
+		BC4000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.crewline.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Crewline;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		L10000000000000000000001 /* Build configuration list for PBXProject "Crewline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC1000000000000000000001 /* Debug */,
+				BC1000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L10000000000000000000002 /* Build configuration list for PBXNativeTarget "Crewline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC2000000000000000000001 /* Debug */,
+				BC2000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L10000000000000000000003 /* Build configuration list for PBXNativeTarget "CrewlineTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC3000000000000000000001 /* Debug */,
+				BC3000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L10000000000000000000004 /* Build configuration list for PBXNativeTarget "CrewlineUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC4000000000000000000001 /* Debug */,
+				BC4000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D10000000000000000000001 /* Project object */;
+}

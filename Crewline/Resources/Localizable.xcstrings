@@ -1,0 +1,609 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "*" : {
+
+    },
+    "%@ — %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ — %2$@"
+          }
+        }
+      }
+    },
+    "%@ (%lld)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ (%2$lld)"
+          }
+        }
+      }
+    },
+    "%@ • %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ • %2$@"
+          }
+        }
+      }
+    },
+    "%@ • %lld %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ • %2$lld %3$@"
+          }
+        }
+      }
+    },
+    "%@ • $%@ / %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ • $%2$@ / %3$@"
+          }
+        }
+      }
+    },
+    "%@ × %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ × %2$@"
+          }
+        }
+      }
+    },
+    "%@ Report" : {
+
+    },
+    "%lld evidence attachment%@ captured" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld evidence attachment%2$@ captured"
+          }
+        }
+      }
+    },
+    "%lld KB • %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld KB • %2$@"
+          }
+        }
+      }
+    },
+    "%lld min" : {
+
+    },
+    "%lld min labor • %lld parts logged" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld min labor • %2$lld parts logged"
+          }
+        }
+      }
+    },
+    "%lld sections • %lld items" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld sections • %2$lld items"
+          }
+        }
+      }
+    },
+    "%lld%%" : {
+
+    },
+    "Accept & Attach Signature" : {
+
+    },
+    "Add" : {
+
+    },
+    "Add demo work order" : {
+
+    },
+    "Add Inspection Item" : {
+
+    },
+    "Add Item to Section" : {
+
+    },
+    "Add Part" : {
+
+    },
+    "Add Photo" : {
+
+    },
+    "Add Section" : {
+
+    },
+    "Add Smart Logic (Show When)" : {
+
+    },
+    "Admin" : {
+
+    },
+    "Approvals" : {
+
+    },
+    "Approve" : {
+
+    },
+    "Asset: %@" : {
+
+    },
+    "Assets" : {
+
+    },
+    "Assets (%lld)" : {
+
+    },
+    "Assign to %@" : {
+
+    },
+    "Audit Timeline (%lld)" : {
+
+    },
+    "Avg closure time: %lld min • Core Data Outbox FIFO" : {
+
+    },
+    "Block" : {
+
+    },
+    "Block Job" : {
+
+    },
+    "Blocker Reason" : {
+
+    },
+    "Build New Template Version" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Capture Field Test Frame (Simulator)" : {
+
+    },
+    "Capture Inspection Photo" : {
+
+    },
+    "Capture Sign-off Signature" : {
+
+    },
+    "Capture Signature" : {
+
+    },
+    "Captured Evidence (%lld)" : {
+
+    },
+    "Catalog Parts" : {
+
+    },
+    "Checklist completion %lld percent" : {
+
+    },
+    "Choose from Photo Library" : {
+
+    },
+    "Clear" : {
+
+    },
+    "Clear Markup" : {
+
+    },
+    "Close" : {
+
+    },
+    "Completed" : {
+
+    },
+    "Crewline" : {
+
+    },
+    "Crewline logo" : {
+
+    },
+    "crewline.app.title" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crewline"
+          }
+        }
+      }
+    },
+    "crewline.jobs.count" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld job"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld jobs"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "crewline.sync.pending" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld change pending sync"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld changes pending sync"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Customer Sign-off Canvas" : {
+
+    },
+    "Customer Signature" : {
+
+    },
+    "Day" : {
+
+    },
+    "Delete evidence" : {
+
+    },
+    "Details" : {
+
+    },
+    "Dispatch Board" : {
+
+    },
+    "Done" : {
+
+    },
+    "Drag Job Here to Reassign" : {
+
+    },
+    "Drain Outbox Now" : {
+
+    },
+    "Duration: %lld minutes" : {
+
+    },
+    "Enter value" : {
+
+    },
+    "Equals value (e.g., true)" : {
+
+    },
+    "Explain the blocker for dispatch…" : {
+
+    },
+    "Explain what the technician needs to rework…" : {
+
+    },
+    "Field Account" : {
+
+    },
+    "Filter work orders by schedule" : {
+
+    },
+    "Global search" : {
+
+    },
+    "Hello, %@" : {
+
+    },
+    "Insights" : {
+
+    },
+    "Inspection Photo" : {
+
+    },
+    "Inspection Templates (%lld)" : {
+
+    },
+    "Item prompt…" : {
+
+    },
+    "Items in %@" : {
+
+    },
+    "Labor Entries" : {
+
+    },
+    "Loading admin configuration…" : {
+
+    },
+    "Loading approvals queue…" : {
+
+    },
+    "Loading checklist…" : {
+
+    },
+    "Loading dispatch board…" : {
+
+    },
+    "Loading work order…" : {
+
+    },
+    "Log Labor Time" : {
+
+    },
+    "Log Time" : {
+
+    },
+    "Mandatory Rejection Note" : {
+
+    },
+    "Name" : {
+
+    },
+    "No timeline events recorded yet." : {
+
+    },
+    "Open Camera" : {
+
+    },
+    "Parts Used" : {
+
+    },
+    "Pending sync" : {
+
+    },
+    "Photo Evidence" : {
+
+    },
+    "Photo Linked ✓" : {
+
+    },
+    "Pinned Template v%lld" : {
+
+    },
+    "Preview PDF report" : {
+
+    },
+    "Profile and settings" : {
+
+    },
+    "Publish" : {
+
+    },
+    "Qty: %lld" : {
+
+    },
+    "Quantity" : {
+
+    },
+    "Quick Persona Demo (RBAC)" : {
+
+    },
+    "Reason" : {
+
+    },
+    "Reassign" : {
+
+    },
+    "Reassign %@" : {
+
+    },
+    "Reject %@" : {
+
+    },
+    "Reject + Note" : {
+
+    },
+    "Report Blocker" : {
+
+    },
+    "Required" : {
+
+    },
+    "Return Job" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save Evidence" : {
+
+    },
+    "Schedule Filter" : {
+
+    },
+    "Search" : {
+
+    },
+    "Search jobs, sites, assets…" : {
+
+    },
+    "Search offline across work orders, sites, and asset QR/serial numbers." : {
+
+    },
+    "Section" : {
+
+    },
+    "Sections" : {
+
+    },
+    "Select item" : {
+
+    },
+    "Serial: %@ • QR: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Serial: %1$@ • QR: %2$@"
+          }
+        }
+      }
+    },
+    "Session Locked" : {
+
+    },
+    "Settings" : {
+
+    },
+    "Share PDF report" : {
+
+    },
+    "Sign here with finger or Apple Pencil" : {
+
+    },
+    "Sign In" : {
+
+    },
+    "Sign Out" : {
+
+    },
+    "Signature" : {
+
+    },
+    "Signature Captured ✓" : {
+
+    },
+    "Signature Protected" : {
+
+    },
+    "Signed by %@ (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Signed by %1$@ (%2$@)"
+          }
+        }
+      }
+    },
+    "Signed in as %@. Unlock with Face ID or passcode to resume." : {
+
+    },
+    "Sites" : {
+
+    },
+    "Sites (%lld)" : {
+
+    },
+    "SLA Target" : {
+
+    },
+    "Started At" : {
+
+    },
+    "Switch Demo Persona" : {
+
+    },
+    "Switch to %@" : {
+
+    },
+    "Sync & Offline Diagnostics" : {
+
+    },
+    "Sync Engine Health" : {
+
+    },
+    "Sync Status" : {
+
+    },
+    "Sync status: %@" : {
+
+    },
+    "Team & Roles (%lld)" : {
+
+    },
+    "Tech: %@" : {
+
+    },
+    "Template" : {
+
+    },
+    "Template Builder" : {
+
+    },
+    "Template Name" : {
+
+    },
+    "Today" : {
+
+    },
+    "Totals Summary" : {
+
+    },
+    "Trigger Item" : {
+
+    },
+    "Type" : {
+
+    },
+    "Undo" : {
+
+    },
+    "Unlock Session" : {
+
+    },
+    "Validate & Save Checklist" : {
+
+    },
+    "Weekly completion bar chart" : {
+
+    },
+    "Weekly Work Order Completions" : {
+
+    },
+    "Work Orders" : {
+
+    },
+    "Work performed note…" : {
+
+    },
+    "Your field operations, clarified." : {
+
+    }
+  },
+  "version" : "1.0"
+}
